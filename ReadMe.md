@@ -1,0 +1,1 @@
+# Hi, I'm AKINWALE MICHEAL and here i'll be documenting my 30 days of python learning here on my repositories and i'll provide answers to all tasks given and will be carrying you along. Thank you for your time 
